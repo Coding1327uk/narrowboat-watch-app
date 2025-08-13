@@ -1,3 +1,4 @@
+import 'react-native-reanimated';
 import { Link } from 'expo-router';
 import { View, Text, Button } from 'react-native';
 
